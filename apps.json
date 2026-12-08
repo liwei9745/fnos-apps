@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T20:03:01Z",
+  "generated_at": "2026-12-08T20:04:53Z",
   "source": {
     "name": "conversun/fnos-apps",
     "url": "https://github.com/conversun/fnos-apps"
@@ -1137,7 +1137,7 @@
         "arm"
       ],
       "updated_at": "2026-11-28T02:39:25Z",
-      "download_count": 10209,
+      "download_count": 10210,
       "app_type": "native",
       "category": "store"
     },
