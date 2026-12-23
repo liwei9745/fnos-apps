@@ -222,8 +222,8 @@
       "description": "中国电信自研星辰超级智能体，支持 AI 办公、文档生成与多模型调度",
       "source_url": "https://github.com/mwh1987/fnos-teleagent/releases",
       "github_repo": "mwh1987/fnos-teleagent",
-      "latest_version": "3.2.0",
-      "updated_at": "2026-12-07T21:32:42Z"
+      "latest_version": "3.3.0",
+      "updated_at": "2026-12-22T15:48:43Z"
     },
     {
       "name": "gately",
@@ -231,8 +231,8 @@
       "description": "网络网关，集成 DDNS、反向代理、证书与内网穿透",
       "source_url": "https://github.com/wangwanjie/gately/releases",
       "github_repo": "wangwanjie/gately",
-      "latest_version": "0.7.9",
-      "updated_at": "2026-12-20T14:50:56Z"
+      "latest_version": "0.8.0",
+      "updated_at": "2026-12-23T07:16:27Z"
     }
   ]
 }
