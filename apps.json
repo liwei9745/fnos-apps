@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:33:39Z",
+  "generated_at": "2026-12-23T15:34:53Z",
   "source": {
     "name": "conversun/fnos-apps",
     "url": "https://github.com/conversun/fnos-apps"
@@ -2437,7 +2437,7 @@
         "arm"
       ],
       "updated_at": "2026-12-23T08:04:42Z",
-      "download_count": 2773,
+      "download_count": 2780,
       "app_type": "docker",
       "category": "system"
     },
@@ -2585,7 +2585,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:45:15Z",
-      "download_count": 16737,
+      "download_count": 16745,
       "app_type": "native",
       "category": "system"
     },
@@ -3696,7 +3696,7 @@
         "arm"
       ],
       "updated_at": "2026-12-15T08:03:03Z",
-      "download_count": 12474,
+      "download_count": 12486,
       "app_type": "docker",
       "category": "network"
     },
