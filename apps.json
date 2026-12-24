@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T15:29:06Z",
+  "generated_at": "2026-12-24T15:29:51Z",
   "source": {
     "name": "conversun/fnos-apps",
     "url": "https://github.com/conversun/fnos-apps"
@@ -842,7 +842,7 @@
         "arm"
       ],
       "updated_at": "2026-12-18T08:03:57Z",
-      "download_count": 10734,
+      "download_count": 10753,
       "app_type": "native",
       "category": "network"
     },
@@ -1137,7 +1137,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T20:04:26Z",
-      "download_count": 16691,
+      "download_count": 16701,
       "app_type": "native",
       "category": "store"
     },
@@ -1219,7 +1219,7 @@
         "x86"
       ],
       "updated_at": "2026-12-13T18:43:41Z",
-      "download_count": 3787,
+      "download_count": 3792,
       "app_type": "native",
       "category": "media"
     },
@@ -1616,7 +1616,7 @@
         "arm"
       ],
       "updated_at": "2026-12-24T08:04:08Z",
-      "download_count": 3586,
+      "download_count": 3610,
       "app_type": "docker",
       "category": "media"
     },
@@ -2585,7 +2585,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:45:15Z",
-      "download_count": 18486,
+      "download_count": 18493,
       "app_type": "native",
       "category": "system"
     },
@@ -2730,7 +2730,7 @@
         "x86"
       ],
       "updated_at": "2026-12-15T08:03:06Z",
-      "download_count": 7967,
+      "download_count": 7977,
       "app_type": "native",
       "category": "system"
     },
@@ -2772,7 +2772,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:46:01Z",
-      "download_count": 10697,
+      "download_count": 10708,
       "app_type": "native",
       "category": "system"
     },
@@ -3318,7 +3318,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:46:11Z",
-      "download_count": 5257,
+      "download_count": 5266,
       "app_type": "native",
       "category": "network"
     },
@@ -3360,7 +3360,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:44:22Z",
-      "download_count": 4775,
+      "download_count": 4784,
       "app_type": "docker",
       "category": "network",
       "post_install_note": "SakuraFrp 容器使用 host 网络模式运行。首次安装后，请通过远程管理面板创建并启动隧道。"
@@ -3612,7 +3612,7 @@
         "x86"
       ],
       "updated_at": "2026-12-13T18:45:39Z",
-      "download_count": 2449,
+      "download_count": 2453,
       "app_type": "native",
       "category": "system"
     },
@@ -3759,7 +3759,7 @@
         "arm"
       ],
       "updated_at": "2026-12-24T08:04:11Z",
-      "download_count": 3115,
+      "download_count": 3145,
       "app_type": "docker",
       "category": "download"
     },
@@ -3989,7 +3989,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:46:14Z",
-      "download_count": 4981,
+      "download_count": 4996,
       "app_type": "native",
       "category": "system"
     },
@@ -4052,7 +4052,7 @@
         "arm"
       ],
       "updated_at": "2026-12-13T18:45:59Z",
-      "download_count": 4474,
+      "download_count": 4485,
       "app_type": "docker",
       "category": "automation",
       "post_install_note": "ZoneFoundry Bridge 客户端容器使用 host 网络模式运行。首次启动后到容器日志里找一行『Setup code: ZF-XXXX』，在 ZoneFoundry iOS app → 更多 → 桥接 → + → 输入设置码 中填入即可（~5 秒内自动配对完成）。"
